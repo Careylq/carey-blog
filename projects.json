@@ -1,0 +1,35 @@
+{
+  "_comment": "项目经历页数据。新增项目在这里加一条即可, 构建后自动生成页面。links 留空字符串表示不显示。",
+  "projects": [
+    {
+      "name": "生成艺术实验室",
+      "en": "Generative Art Lab",
+      "year": "2025",
+      "desc": "零依赖的浏览器生成艺术应用:分形深缩放、流场粒子、元胞自动机、L 系统、音频可视化与遗传算法进化艺术 6 大模块,支持可复现随机种子、快照画廊与 PNG 导出。",
+      "tech": ["HTML/CSS/JS", "Canvas 2D", "Web Audio", "遗传算法"],
+      "highlights": ["零依赖单页应用", "可复现随机种子", "交互式进化选择"],
+      "links": { "github": "https://github.com/Careylq", "demo": "" },
+      "featured": true
+    },
+    {
+      "name": "Carey 的技术博客",
+      "en": "Static Tech Blog",
+      "year": "2025",
+      "desc": "纯静态 Markdown 博客系统:Node 构建生成静态 HTML,内置代码高亮、搜索、标签归档、深色模式、RSS 与 PWA 离线支持,零 CDN 依赖。",
+      "tech": ["Node.js", "Markdown", "marked", "highlight.js"],
+      "highlights": ["构建期预渲染 + SEO", "零 CDN 国内友好", "支持离线访问"],
+      "links": { "github": "https://github.com/Careylq", "demo": "" },
+      "featured": true
+    },
+    {
+      "name": "我的下一个项目",
+      "en": "Coming Project",
+      "year": "",
+      "desc": "示例卡片:在这里展示你的下一个作品。写清楚「做了什么、解决了什么问题、用了什么技术」,面试官最喜欢看到有亮点的项目。",
+      "tech": ["待补充"],
+      "highlights": ["亮点 1", "亮点 2", "亮点 3"],
+      "links": { "github": "", "demo": "" },
+      "featured": false
+    }
+  ]
+}

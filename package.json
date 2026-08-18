@@ -1,0 +1,17 @@
+{
+  "name": "echolu-blog",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "EchoLu 的静态技术博客 — 纯静态 Markdown 博客 (Apple 风格)",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node server.js",
+    "preview": "node server.js --no-watch",
+    "new": "node scripts/new-post.js"
+  },
+  "devDependencies": {
+    "highlight.js": "^11.12.0",
+    "marked": "^15.0.12"
+  }
+}

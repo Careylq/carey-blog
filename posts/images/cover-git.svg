@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2b53"/>
+      <stop offset="0.5" stop-color="#2e1a47"/>
+      <stop offset="1" stop-color="#0f3460"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#ff7ab8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff7ab8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bg)"/>
+  <rect width="1600" height="700" fill="url(#glow)"/>
+  <!-- 分支树形装饰: 隐喻 Git 分支 -->
+  <g stroke="#4fd6c8" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M 300 560 C 380 430 420 360 520 300"/>
+    <path d="M 520 300 C 600 260 660 260 760 240"/>
+    <path d="M 520 300 C 620 380 700 420 820 460"/>
+    <path d="M 760 240 C 820 210 880 200 960 180"/>
+    <path d="M 820 460 C 900 500 940 520 1020 540"/>
+    <circle cx="520" cy="300" r="14" fill="#4fd6c8"/>
+    <circle cx="760" cy="240" r="11" fill="#7c8cff"/>
+    <circle cx="820" cy="460" r="11" fill="#7c8cff"/>
+    <circle cx="960" cy="180" r="9" fill="#4fd6c8"/>
+    <circle cx="1020" cy="540" r="9" fill="#4fd6c8"/>
+  </g>
+  <!-- 提交节点 -->
+  <g fill="#ffd166" opacity="0.85">
+    <circle cx="300" cy="560" r="8"/>
+    <circle cx="420" cy="360" r="6"/>
+    <circle cx="620" cy="380" r="6"/>
+    <circle cx="880" cy="200" r="5"/>
+    <circle cx="900" cy="500" r="5"/>
+  </g>
+</svg>

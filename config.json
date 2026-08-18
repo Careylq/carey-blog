@@ -1,0 +1,15 @@
+{
+  "title": "Carey 的技术博客",
+  "subtitle": "技术记录 · 面试备战 · 踩坑分享",
+  "author": "Carey",
+  "avatarText": "CA",
+  "avatarColor": "#0071e3",
+  "domain": "https://carey-blog.pages.dev",
+  "description": "Carey 的个人技术博客 —— 记录编程路上的笔记、面试题解与项目实践。",
+  "about": "你好,我是 Carey,一名前端/全栈方向的程序员。\n\n这个博客用来记录我编程路上的技术笔记、面试准备和项目实践,也会分享踩过的坑和一些零散的思考。\n\n目标是做一个真实、有沉淀的技术博客 —— 文章都是我亲自写的,欢迎交流指正。",
+  "social": {
+    "github": "https://github.com/Careylq",
+    "email": "3323544640@qq.com"
+  },
+  "footer": "用 ❤️ 与 Markdown 写成"
+}
